@@ -109,11 +109,6 @@ npm run dev
 # http://localhost:3000
 \`\`\`
 
-### Opción 3: Desplegar en Vercel
-
-1. Haz clic en el botón "Publish" en la interfaz de v0
-2. Conecta tu cuenta de Vercel
-3. El sitio se desplegará automáticamente
 
 ## 👥 División del Trabajo en Equipo
 
